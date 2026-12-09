@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="웹 개발을 배우는 SonJH0의 자기소개, 기술 노트와 GitHub 프로젝트.">
+  <title>SonJH0 · 개발 포트폴리오</title>
+  <link rel="icon" href="images/profile.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+  <script src="js/projects.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="shell bar">
+      <a href="#hero" class="brand" aria-label="SonJH0 처음으로"><span class="brand-mark" aria-hidden="true">{ }</span> SonJH0<span class="brand-dot">.</span></a>
+      <button id="menu-toggle" class="icon-button menu-button" aria-label="메뉴 열기" aria-controls="nav" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+      <nav id="nav" aria-label="주 메뉴">
+        <a href="#hero">처음</a><a href="#about">소개</a><a href="#skills">기술</a><a href="#projects">프로젝트</a><a href="#contact">문의</a><a href="#footer">소셜</a>
+      </nav>
+      <button id="theme-toggle" class="icon-button" aria-label="다크 모드" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="shell hero-layout">
+        <div>
+          <p class="eyebrow"><span class="rule"></span> DEVELOPER PORTFOLIO</p>
+          <h1 id="hero-title">작은 코드로,<br><em>웹을 만듭니다.</em></h1>
+          <p class="intro">안녕하세요, 웹 개발을 배우는 <strong>SonJH0</strong>입니다.<br>직접 만든 화면과 GitHub에 기록한 프로젝트를 소개합니다.</p>
+          <div class="actions"><a class="button primary" href="#projects">프로젝트 보기</a><a class="button secondary" href="#about">자기소개</a></div>
+        </div>
+        <figure class="artboard" role="img" aria-label="프런트엔드 기술을 세 개의 입체 키캡으로 표현한 일러스트">
+          <div class="art-rail" aria-hidden="true"><span class="dots">● ● ●</span><span>workspace / frontend</span></div>
+          <div class="stage" aria-hidden="true">
+            <div class="caps"><div class="cap html-key"><b>&lt;/&gt;</b><small>HTML</small></div><div class="cap css-key"><b>{ }</b><small>CSS</small></div><div class="cap js-key"><b>JS</b><small>Script</small></div></div>
+          </div>
+        </figure>
+      </div>
+    </section>
+    <section id="about" class="shell section about" aria-labelledby="about-title">
+      <div class="section-heading reveal"><p class="eyebrow">ABOUT ME</p><h2 id="about-title">저를 소개합니다<span>.</span></h2></div>
+      <div class="about-content reveal"><img src="images/profile.png" width="76" height="76" alt="SonJH0의 GitHub 프로필 이미지"><div><h3>SonJH0</h3><p>제 GitHub에는 파이썬 콘솔 퀴즈처럼 기초를 연습한 프로젝트가 있습니다. 지금은 브라우저에서 사람의 입력에 반응하는 화면을 배우고 있습니다. 이 페이지의 테마 버튼과 문의 폼에는 그동안 익힌 DOM 조작과 이벤트 처리를 담았습니다.</p></div></div>
+    </section>
+    <section id="skills" class="band" aria-labelledby="skills-title"><div class="shell section">
+      <div class="section-heading reveal"><p class="eyebrow">SKILLS</p><h2 id="skills-title">사용한 기술<span>.</span></h2></div>
+      <ul class="skills-list">
+        <li class="reveal"><span class="glyph">&lt;/&gt;</span><h3>HTML</h3><p>제목, 메뉴, 폼에 각자의 역할을 담아 페이지의 구조를 만듭니다.</p></li>
+        <li class="reveal"><span class="glyph">{ }</span><h3>CSS</h3><p>화면 너비에 맞춰 카드를 배치하고, 테마에 따라 색상을 바꿉니다.</p></li>
+        <li class="reveal"><span class="glyph">JS</span><h3>JavaScript</h3><p>클릭과 입력을 감지하고, GitHub에서 가져온 데이터를 화면에 그립니다.</p></li>
+      </ul>
+    </div></section>
+    <section id="projects" class="shell section" aria-labelledby="projects-title">
+      <div class="section-heading reveal"><p class="eyebrow">PROJECTS</p><h2 id="projects-title">프로젝트 기록<span>.</span></h2><p>GitHub 공개 저장소를 최근 업데이트 순으로 모았습니다.</p></div>
+      <div id="filters" class="filters" aria-label="저장소 필터" role="group" hidden><button type="button" data-filter="all" aria-pressed="true">전체</button><button type="button" data-filter="python" aria-pressed="false">Python</button><button type="button" data-filter="other" aria-pressed="false">그 외</button></div>
+      <p id="project-status" role="status">프로젝트 로딩 중…</p>
+      <button id="retry" type="button" class="button secondary" hidden>다시 시도</button>
+      <div id="project-grid" class="project-grid"></div>
+    </section>
+    <section id="contact" class="band" aria-labelledby="contact-title"><div class="shell section contact-layout">
+      <div class="section-heading reveal"><p class="eyebrow">CONTACT</p><h2 id="contact-title">문의하기<span>.</span></h2><p>세 항목을 입력하고 제출을 눌러 보세요.<br>이 연습용 폼은 브라우저에서 입력을 검사합니다.<br>입력한 내용은 전송되거나 저장되지 않습니다.</p></div>
+      <form id="contact-form" novalidate>
+        <label for="name">이름</label><input id="name" name="name" autocomplete="name" required aria-describedby="name-error"><small class="error" id="name-error" aria-live="polite"></small>
+        <label for="email">이메일</label><input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><small class="error" id="email-error" aria-live="polite"></small>
+        <label for="message">메시지</label><textarea id="message" name="message" rows="4" required aria-describedby="message-error"></textarea><small class="error" id="message-error" aria-live="polite"></small>
+        <button class="button primary" type="submit">제출하기</button><p id="form-status" role="status"></p>
+      </form>
+    </div></section>
+  </main>
+  <footer id="footer"><div class="shell footer-inner"><span>© <span id="year"></span> SonJH0</span><a href="https://github.com/SonJH0">GitHub 프로필</a><a href="#hero">처음으로</a></div></footer>
+  <button id="to-top" class="icon-button" type="button" aria-label="맨 위로 이동" hidden><span aria-hidden="true">↑</span></button>
+</body>
+</html>
