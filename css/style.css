@@ -50,8 +50,8 @@ button { cursor: pointer; }
 .brand { display: inline-flex; align-items: center; font-family: system-ui, sans-serif; font-size: 1.35rem; font-weight: 780; letter-spacing: -.06em; margin-right: auto; }
 .brand-mark { margin-right: .55rem; color: var(--on-button); background: var(--button); padding: .12rem .35rem; border-radius: .42rem; font: bold 1rem/1.45 var(--mono); }
 .brand-dot, h2 span { color: var(--accent); }
-.icon-button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); background: var(--card); border-radius: 50%; font-size: 1.4rem; line-height: 1; }
-.icon-button:hover { background: var(--band); }
+.icon-button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--line); background: var(--card); border-radius: 50%; font-size: 1.4rem; line-height: 1; transition: background-color .2s, border-color .2s; }
+.icon-button:hover { background: var(--badge); border-color: var(--accent); }
 nav { display: none; position: absolute; inset: 100% 0 auto; padding: .75rem var(--gutter); background: var(--card); border-bottom: 1px solid var(--line); }
 nav.active { display: flex; flex-direction: column; }
 nav a { padding: .48rem .6rem; color: var(--muted); font-weight: 650; font-size: .94rem; }
@@ -95,8 +95,10 @@ h3 { font-size: 1.25rem; line-height: 1.4; letter-spacing: -.035em; }
 .skills-list li:hover, .project-card:hover { transform: translateY(-3px); border-color: var(--accent); }
 .glyph { display: inline-grid; place-items: center; width: 3rem; height: 3rem; margin-bottom: 1.1rem; border-radius: .65rem; background: var(--badge); color: var(--accent); font: bold 1.3rem var(--mono); }
 .filters { margin: 1.6rem 0 .7rem; }
-.filters button { background: var(--card); border: 1px solid var(--line); border-radius: 2rem; padding: .4rem 1rem; transition: background-color .2s; }
+.filters button { background: var(--card); border: 1px solid var(--line); border-radius: 2rem; padding: .4rem 1rem; transition: background-color .2s, border-color .2s; }
+.filters button:hover { background: var(--badge); border-color: var(--accent); }
 .filters button[aria-pressed="true"] { background: var(--button); color: var(--on-button); }
+.filters button[aria-pressed="true"]:hover { background: var(--accent); }
 #project-status { color: var(--muted); margin: .75rem 0; }
 .project-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); }
 .project-card { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
@@ -115,6 +117,7 @@ form .button { justify-self: start; }
 .footer-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; padding-block: 1.5rem; font-size: .9rem; }
 .footer-inner > span { margin-right: auto; }
 #to-top { position: fixed; bottom: 1.1rem; right: 1.1rem; z-index: 3; box-shadow: var(--shadow); color: var(--on-button); background: var(--button); }
+#to-top:hover { background: var(--accent); }
 .reveal.visible { animation: enter .5s ease-out both; }
 @keyframes enter { from { opacity: .2; translate: 0 12px; } to { opacity: 1; translate: 0 0; } }
 @media (min-width: 768px) {
